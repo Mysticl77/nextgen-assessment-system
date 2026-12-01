@@ -1,1 +1,2 @@
 # nextgen-assessment-system
+**NextGen Assessment System** is an AI-powered online examination platform designed to make assessments smarter, faster, and more interactive. It supports multiple question types, live tests, automated evaluation, AI-generated questions, and student performance analysis. The platform helps teachers manage assessments efficiently and enables students to test and improve their skills through a modern digital learning experience.
